@@ -1,0 +1,112 @@
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* LOGIN PAGE */
+
+.loginContainer{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(to right,#7dd3fc,#38bdf8);
+}
+
+.loginCard{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  width:350px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.loginCard h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.loginCard input{
+  width:100%;
+  padding:8px;
+  margin-bottom:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+.loginCard button{
+  width:100%;
+  padding:10px;
+  background:#0284c7;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* HEADER */
+
+.header{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  background:#1e293b;
+  padding:15px;
+}
+
+.header button{
+  background:none;
+  border:none;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.activeBtn{
+  color:#38bdf8;
+}
+
+.logoutBtn{
+  margin-left:auto;
+  margin-right:20px;
+  color:#f87171;
+}
+
+/* CONTENT */
+
+.content{
+  padding:20px;
+}
+
+.blogCard{
+  border-bottom:1px solid #ccc;
+  padding:10px 0;
+}
+
+/* GALLERY */
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:15px;
+}
+
+.pictureCard{
+  border:1px solid #ddd;
+  padding:10px;
+  border-radius:5px;
+}
+
+.pictureCard img{
+  width:100%;
+  border-radius:5px;
+}
+
+/* FOOTER */
+
+.footer{
+  background:#1e293b;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
